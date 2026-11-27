@@ -1,0 +1,19 @@
+tmux.conf
+  s_c59b9a8ca2d64d::t_0568d10bd89001 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5d602556a481ebd4e42fa7ff500dd06a50e5b44d",
+  "prompts": {},
+  "sessions": {
+    "s_c59b9a8ca2d64d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0f6ecd7-fe98-4eba-ab92-02cc9d796f6b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "teo-lin <85103697+teo-lin@users.noreply.github.com>"
+    }
+  }
+}
